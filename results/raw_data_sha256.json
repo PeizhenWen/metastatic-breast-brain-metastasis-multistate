@@ -1,0 +1,354 @@
+{
+  "topic_id": "study",
+  "generated_at_utc": "2026-12-11T18:13:37Z",
+  "original_step0_files": 19,
+  "supplemental_public_files": 24,
+  "total_files": 43,
+  "total_bytes": 8176661,
+  "files": [
+    {
+      "relative_path": "primary/msk_chord_2024_breast_clinical_patient.tsv",
+      "role": "primary",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_clinical_patient.txt",
+      "bytes": 911543,
+      "sha256": "c078a36bbf98512b60b361a32ea48494e37c303c9a12763c613b2cfaf5eb5129",
+      "note": "MSK-CHORD 5,368 Breast Cancer patients"
+    },
+    {
+      "relative_path": "primary/msk_chord_2024_breast_clinical_sample.tsv",
+      "role": "primary",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_clinical_sample.txt",
+      "bytes": 1419999,
+      "sha256": "b8cf3262e503929d4e28e4a7e64764c12df5c4f1a41cdade7f556fb164cb96ec",
+      "note": "MSK-CHORD Breast Cancer sample metadata"
+    },
+    {
+      "relative_path": "primary/msk_chord_2024_breast_timeline_tumor_sites.tsv.gz",
+      "role": "primary",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_timeline_tumor_sites.txt",
+      "bytes": 533878,
+      "sha256": "1fa1a7ad278947e32d1e3f43bb027b443a4e684d66169b5b98297ec3d78e7967",
+      "note": "MSK-CHORD Breast longitudinal NLP metastatic organ sites timeline"
+    },
+    {
+      "relative_path": "primary/msk_chord_2024_breast_timeline_treatment.tsv.gz",
+      "role": "primary",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_timeline_treatment.txt",
+      "bytes": 301675,
+      "sha256": "7ebf97f09b345e09e7ebb9cbbb820b54fd1282b8d15161ec209c6de36405f988",
+      "note": "MSK-CHORD Breast longitudinal systemic therapy timeline (incl. tucatinib/T-DXd)"
+    },
+    {
+      "relative_path": "primary/msk_chord_2024_breast_timeline_radiation.tsv.gz",
+      "role": "primary",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_timeline_radiation.txt",
+      "bytes": 37296,
+      "sha256": "57c73dea7f4ccf2dba2483ac7b88d72af204804423d38c9023e1a83aa3e4cfff",
+      "note": "MSK-CHORD Breast longitudinal radiation/brain RT timeline"
+    },
+    {
+      "relative_path": "primary/msk_impact_50k_2026_breast_clinical_patient.tsv",
+      "role": "primary",
+      "source_url": "https://www.cbioportal.org/api/studies/msk_impact_50k_2026/clinical-data?clinicalDataType=PATIENT",
+      "bytes": 243195,
+      "sha256": "21043e5ce4b73c3e8050026c639ddb34761760f8e5c22662567f5257c35028e9",
+      "note": "MSK-IMPACT 50K 2026 exact Breast Cancer patients (ANCESTRY_LABEL)"
+    },
+    {
+      "relative_path": "primary/msk_impact_50k_2026_breast_clinical_sample.tsv",
+      "role": "primary",
+      "source_url": "https://www.cbioportal.org/api/studies/msk_impact_50k_2026/clinical-data?clinicalDataType=SAMPLE",
+      "bytes": 767785,
+      "sha256": "bbb7eb28494fcec99a7ddd17ab831151b373cba9d607f8d6da0e939d8fda351d",
+      "note": "MSK-IMPACT 50K 2026 exact Breast Cancer samples (FACETS_WGD)"
+    },
+    {
+      "relative_path": "validation/brca_mbcproject_2022_clinical_patient.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_mbcproject_2022/data_clinical_patient.txt",
+      "bytes": 410709,
+      "sha256": "af713c02b3eb049c74f26edd783660dbbdc83f111fd7c6a594a7112436f46381",
+      "note": "Broad MBCProject 301 non-MSK US metastatic breast cancer"
+    },
+    {
+      "relative_path": "validation/brca_mbcproject_2022_clinical_sample.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_mbcproject_2022/data_clinical_sample.txt",
+      "bytes": 158763,
+      "sha256": "55d6d96ac2bf44c8f020d4db9b475f3e97484dc3abaedfac09f4aa077dbf8c2c",
+      "note": "Broad MBCProject 301 non-MSK US metastatic breast cancer"
+    },
+    {
+      "relative_path": "validation/brca_aurora_2023_clinical_patient.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_aurora_2023/data_clinical_patient.txt",
+      "bytes": 18653,
+      "sha256": "928e2181456f6898134d070b9a0012145f178fead39b27afb0d12b8b0491ef70",
+      "note": "AURORA US 55 patients / 155 paired primary-metastatic samples"
+    },
+    {
+      "relative_path": "validation/brca_aurora_2023_clinical_sample.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_aurora_2023/data_clinical_sample.txt",
+      "bytes": 29439,
+      "sha256": "5f8e17aa3b54038afafc28191b43508f8b91b85bdffd095ab09c1f71d18ef742",
+      "note": "AURORA US 55 patients / 155 paired primary-metastatic samples"
+    },
+    {
+      "relative_path": "validation/brca_metabric_clinical_patient.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_metabric/data_clinical_patient.txt",
+      "bytes": 408387,
+      "sha256": "2a6bbadc6e4b2b07c0505559d438da959fc5c9aba55c7194abc394e2d6454995",
+      "note": "METABRIC 2,509 UK/Canada validation"
+    },
+    {
+      "relative_path": "validation/brca_metabric_clinical_sample.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_metabric/data_clinical_sample.txt",
+      "bytes": 299020,
+      "sha256": "9a2291e065e2a0a5337b4eaeb09836e70b1bc3e1ed17714a013b53515697e6dc",
+      "note": "METABRIC 2,509 UK/Canada validation"
+    },
+    {
+      "relative_path": "validation/brca_tcga_pan_can_atlas_2018_clinical_patient.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_tcga_pan_can_atlas_2018/data_clinical_patient.txt",
+      "bytes": 341851,
+      "sha256": "13c939025794ce21905ccb3409865fa08506b2283b432f8e3a3022f60a4c7682",
+      "note": "TCGA-BRCA PanCanAtlas 1,084 US WGD/FGA/ancestry validation"
+    },
+    {
+      "relative_path": "validation/brca_tcga_pan_can_atlas_2018_clinical_sample.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_tcga_pan_can_atlas_2018/data_clinical_sample.txt",
+      "bytes": 204137,
+      "sha256": "e96e6e4895a6ddcdb31d508a9e8f5676ca78ce396d2f82cd111a286a17e75ca6",
+      "note": "TCGA-BRCA PanCanAtlas 1,084 US WGD/FGA/ancestry validation"
+    },
+    {
+      "relative_path": "validation/brca_igr_2015_clinical_patient.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_igr_2015/data_clinical_patient.txt",
+      "bytes": 4931,
+      "sha256": "7ebca62bc81db15f838a211d5176972a950295ff72de3f784fb256681679a160",
+      "note": "Gustave Roussy France 216 mBC somatic risk-tier validation"
+    },
+    {
+      "relative_path": "validation/brca_igr_2015_clinical_sample.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_igr_2015/data_clinical_sample.txt",
+      "bytes": 21664,
+      "sha256": "d2e1144ed550ebd530f354e815e4413bf5aede27d741977f51bb21721e7e3088",
+      "note": "Gustave Roussy France 216 mBC somatic risk-tier validation"
+    },
+    {
+      "relative_path": "validation/brca_fuscc_2020_clinical_patient.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_fuscc_2020/data_clinical_patient.txt",
+      "bytes": 9161,
+      "sha256": "d3a29da02678d48f8faf16f588214d4de33fdaba78de3986c50c4d044a81cebe",
+      "note": "FUSCC China 138/69 TNBC East Asian visceral PFS/OS validation"
+    },
+    {
+      "relative_path": "validation/brca_fuscc_2020_clinical_sample.tsv",
+      "role": "validation",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_fuscc_2020/data_clinical_sample.txt",
+      "bytes": 10328,
+      "sha256": "f488244ecf45063b554df1b097730921a9bbe0e4c48917363bc0a2070f64f0c4",
+      "note": "FUSCC China 138/69 TNBC East Asian visceral PFS/OS validation"
+    },
+    {
+      "relative_path": "supplemental/msk_impact_50k_2026_breast_age_at_dx.tsv",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/studies/msk_impact_50k_2026/clinical-data?clinicalDataType=PATIENT&attributeId=AGE_AT_DX",
+      "bytes": 72470,
+      "sha256": "07d5b8f009db215a2fdc8aaf56f541f48c5df38e5347eac0d6c09ea344ae0c6d",
+      "note": "MSK-50K Breast AGE_AT_DX"
+    },
+    {
+      "relative_path": "supplemental/msk_impact_50k_2026_breast_facets_extra.tsv",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/studies/msk_impact_50k_2026/clinical-data?clinicalDataType=SAMPLE",
+      "bytes": 468680,
+      "sha256": "d39d0a8884c1d3b511904137ee2ca26f211fe58043efc6b70ba35cb4f2d215e7",
+      "note": "MSK-50K Breast FACETS_PLOIDY/PURITY/QC/TMB/GENE_PANEL"
+    },
+    {
+      "relative_path": "supplemental/msk_chord_2024_breast_timeline_diagnosis.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_timeline_diagnosis.txt",
+      "bytes": 63475,
+      "sha256": "f89738a9aa21ba5359b75a7279c222058fee5855edbdabbb26d47677f6b6d216",
+      "note": "MSK-CHORD Breast data_timeline_diagnosis.txt"
+    },
+    {
+      "relative_path": "supplemental/msk_chord_2024_breast_timeline_specimen.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_timeline_specimen.txt",
+      "bytes": 31566,
+      "sha256": "e7daa956623badd528018908289825cf506800b85a035ecfe5d1516b41dcc375",
+      "note": "MSK-CHORD Breast data_timeline_specimen.txt"
+    },
+    {
+      "relative_path": "supplemental/msk_chord_2024_breast_timeline_progression.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_timeline_progression.txt",
+      "bytes": 755630,
+      "sha256": "908f37aaa18230373dde6aea6900aefa8c084c2ad1ae70723503961e46e98c02",
+      "note": "MSK-CHORD Breast data_timeline_progression.txt"
+    },
+    {
+      "relative_path": "supplemental/msk_chord_2024_breast_timeline_performance_status.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/msk_chord_2024/data_timeline_performance_status.txt",
+      "bytes": 134763,
+      "sha256": "b0616241ecdd51fee09ffb40258e8006f167d6e49204e5cfe2ad0c6074f32c8b",
+      "note": "MSK-CHORD Breast data_timeline_performance_status.txt"
+    },
+    {
+      "relative_path": "supplemental/msk_chord_2024_mutations_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/msk_chord_2024_mutations/mutations/fetch",
+      "bytes": 109111,
+      "sha256": "d109afac8641c451b8d86a90441adb1cb54a3b26d497795e0b5eccfe071ed199",
+      "note": "msk_chord_2024 40-gene somatic mutations (11675 calls)"
+    },
+    {
+      "relative_path": "supplemental/msk_chord_2024_cna_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/msk_chord_2024_cna/discrete-copy-number/fetch",
+      "bytes": 24817,
+      "sha256": "9c0220d71ba08a8bd20e05c593ed077b65f979c5961a9169d4b2a68ec695d4ba",
+      "note": "msk_chord_2024 40-gene high-level CNA \u00b12 (4588 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_mbcproject_2022_mutations_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_mbcproject_2022_mutations/mutations/fetch",
+      "bytes": 8609,
+      "sha256": "9abdd8cc4240bc77fa01d96ada20d840428c0c0184ccb3a984bb6f5b8ef3e213",
+      "note": "brca_mbcproject_2022 40-gene somatic mutations (624 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_mbcproject_2022_cna_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_mbcproject_2022_gistic/discrete-copy-number/fetch",
+      "bytes": 20364,
+      "sha256": "0f51a9284b9a9bccacee50d1e8ae053855ecbd646bef6694bb1ef6dd330d11b9",
+      "note": "brca_mbcproject_2022 40-gene high-level CNA \u00b12 (3115 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_mbcproject_2022_timeline_treatment.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_mbcproject_2022/data_timeline_treatment.txt",
+      "bytes": 20231,
+      "sha256": "0973d8e416ebce07edc77abf35291a74d28601ed2c00892d2f08d8df67e1aaee",
+      "note": "brca_mbcproject_2022 data_timeline_treatment.txt"
+    },
+    {
+      "relative_path": "supplemental/brca_aurora_2023_mutations_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_aurora_2023_mutations/mutations/fetch",
+      "bytes": 3514,
+      "sha256": "8bd1763fda187f912c16d836cc601a1fdce9c2dc884b459a5d663580333a8053",
+      "note": "brca_aurora_2023 40-gene somatic mutations (368 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_aurora_2023_timeline_followup.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_aurora_2023/data_timeline_followup.txt",
+      "bytes": 455,
+      "sha256": "dcc265080745c5af5060c82b30646c90a14a5498e15dba401d092309489732db",
+      "note": "brca_aurora_2023 data_timeline_followup.txt"
+    },
+    {
+      "relative_path": "supplemental/brca_aurora_2023_timeline_dx.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_aurora_2023/data_timeline_dx.txt",
+      "bytes": 1861,
+      "sha256": "e06687e9c471f00f850260c7f5e51b76591a668e1248b07856a7ddd36b7b9b23",
+      "note": "brca_aurora_2023 data_timeline_dx.txt"
+    },
+    {
+      "relative_path": "supplemental/brca_metabric_mutations_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_metabric_mutations/mutations/fetch",
+      "bytes": 42434,
+      "sha256": "c26d9ef45fbb908f43768ffb52a621ff10e2db8441e01cdec26f90b044e3e032",
+      "note": "brca_metabric 40-gene somatic mutations (4780 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_metabric_cna_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_metabric_cna/discrete-copy-number/fetch",
+      "bytes": 13545,
+      "sha256": "89066c3587b03a94b7ec32875a64b1afcfa9ee8b3e4a05b4499b07ba0b10acf9",
+      "note": "brca_metabric 40-gene high-level CNA \u00b12 (2995 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_tcga_pan_can_atlas_2018_mutations_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_tcga_pan_can_atlas_2018_mutations/mutations/fetch",
+      "bytes": 18849,
+      "sha256": "07955e59d0a2e766e496664e004bea7a1a4023cf608d11433a6ca89e8e3f4806",
+      "note": "brca_tcga_pan_can_atlas_2018 40-gene somatic mutations (1966 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_tcga_pan_can_atlas_2018_cna_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_tcga_pan_can_atlas_2018_gistic/discrete-copy-number/fetch",
+      "bytes": 7098,
+      "sha256": "90f7bc5a2dd1f6e8389c8ed3429af6a3aab8638d861e939bec8653d359f2a0eb",
+      "note": "brca_tcga_pan_can_atlas_2018 40-gene high-level CNA \u00b12 (1292 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_tcga_pan_can_atlas_2018_genetic_ancestry.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://media.githubusercontent.com/media/cBioPortal/datahub/master/public/brca_tcga_pan_can_atlas_2018/data_genetic_ancestry.txt",
+      "bytes": 15885,
+      "sha256": "b305309c163b23a11d704278a34c17a3c97fb61a357b4b2fad9aff6f876e21c0",
+      "note": "brca_tcga_pan_can_atlas_2018 data_genetic_ancestry.txt"
+    },
+    {
+      "relative_path": "supplemental/brca_igr_2015_mutations_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_igr_2015_mutations/mutations/fetch",
+      "bytes": 4223,
+      "sha256": "c54631fef56ab797b62e58d250efc3c31da096db1c61b1d5e07e20a03438a218",
+      "note": "brca_igr_2015 40-gene somatic mutations (432 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_igr_2015_cna_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_igr_2015_cna/discrete-copy-number/fetch",
+      "bytes": 1741,
+      "sha256": "87b63c64fe4e804641e62480959dc01f6a081822adf3c87a8d7044de84a41faa",
+      "note": "brca_igr_2015 40-gene high-level CNA \u00b12 (370 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_fuscc_2020_mutations_keygenes.tsv.gz",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/molecular-profiles/brca_fuscc_2020_mutations/mutations/fetch",
+      "bytes": 1518,
+      "sha256": "3f51a6bf9a38d71e543746e9821ce997f62dcf42936995d03e890d85a7bdf7c5",
+      "note": "brca_fuscc_2020 40-gene somatic mutations (137 calls)"
+    },
+    {
+      "relative_path": "supplemental/brca_tcga_pan_can_atlas_2018_fga.tsv",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/studies/brca_tcga_pan_can_atlas_2018/clinical-data?clinicalDataType=SAMPLE&attributeId=FRACTION_GENOME_ALTERED&pageSize=10000",
+      "bytes": 38493,
+      "sha256": "f371f0a8710e84a132f58f6736463cd52c4f7f69655b3f2f8eff97e7c8963915",
+      "note": "TCGA-BRCA FRACTION_GENOME_ALTERED (1068 samples)"
+    },
+    {
+      "relative_path": "supplemental/msk_chord_2024_breast_fga.tsv",
+      "role": "supplemental_public",
+      "source_url": "https://www.cbioportal.org/api/studies/msk_chord_2024/clinical-data?clinicalDataType=SAMPLE&attributeId=FRACTION_GENOME_ALTERED&pageSize=50000",
+      "bytes": 184915,
+      "sha256": "d5e68974ad4fa863d3981a1fac60c6d9a1212f230158d3b578b09d41408b2a7d",
+      "note": "MSK-CHORD Breast FRACTION_GENOME_ALTERED (5310 samples)"
+    }
+  ]
+}
